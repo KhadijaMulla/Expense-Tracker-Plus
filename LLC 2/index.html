@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker Plus</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>💸 Expense Tracker</h1>
+
+    <button onclick="toggleTheme()" class="toggle">🌗 Toggle Mode</button>
+
+    <div class="top">
+        <div class="card">
+            <h3>Monthly Budget</h3>
+            <input type="number" id="budgetInput" placeholder="Enter budget">
+            <button onclick="setBudget()">Set</button>
+            <p id="budgetText">Budget: ₹0</p>
+        </div>
+
+        <div class="card">
+            <h3>Add Expense</h3>
+            <input type="number" id="amount" placeholder="Amount">
+            <input type="text" id="category" placeholder="Category">
+            <input type="date" id="date">
+            <button onclick="addExpense()">+ Add</button>
+        </div>
+
+        <div class="card">
+            <h3>Total Expense</h3>
+            <h2 id="total">₹0</h2>
+        </div>
+    </div>
+
+    <div class="reports">
+        <h3>Category Summary</h3>
+        <ul id="summary"></ul>
+    </div>
+
+    <div class="chart-box">
+        <h3>Expense Chart</h3>
+        <canvas id="myChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

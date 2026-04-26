@@ -1,0 +1,66 @@
+body {
+    font-family: Arial;
+    background: #1e293b;
+    color: white;
+    text-align: center;
+}
+
+.light {
+    background: #f1f5f9;
+    color: black;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.toggle {
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+.top {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #334155;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+.light .card {
+    background: white;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+    width: 90%;
+}
+
+button {
+    padding: 8px;
+    background: #22c55e;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.reports, .chart-box {
+    margin-top: 20px;
+    background: #334155;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.light .reports, .light .chart-box {
+    background: white;
+}
